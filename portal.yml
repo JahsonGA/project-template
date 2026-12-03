@@ -1,0 +1,8 @@
+# What jahsonga-dev.com shows about this project. The site reads this file every night.
+# Leave a line blank ("") to fall back to GitHub: the repo name, the About description,
+# or the README's first paragraph.
+show: true       # false keeps this repo off the site
+world: code      # code -> the Code Deck, foundry -> the Arcane Library
+status: active   # beta adds a Beta badge
+name: ""         # the panel's title (default: the repo name)
+summary: ""      # the panel's description (default: the About description, then the README)
